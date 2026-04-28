@@ -1,0 +1,7 @@
+/* App.css - Component specific styles */
+
+/* Override any conflicting styles */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

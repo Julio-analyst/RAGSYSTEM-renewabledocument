@@ -1,0 +1,9 @@
+{
+  "name": "RAG System",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Retrieval-Augmented Generation System for smart document search",
+  "keywords": ["rag", "semantic-search", "langchain", "openai", "pinecone"],
+  "author": "Your Name",
+  "license": "MIT"
+}
